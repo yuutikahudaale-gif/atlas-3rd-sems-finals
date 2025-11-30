@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Restyling Outfits in 2025</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Imprima, system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial;
+        background-color: #2b1500;
+        display: flex;
+        justify-content: center;
+        padding: 20px 0;
+      }
+
+      .page-wrapper {
+        width: 95%;
+        max-width: 1200px;
+        background-color: #2b1500;
+        border-radius: 40px;
+        padding: 25px 10px 40px;
+        position: relative;
+      }
+
+      .title-bar {
+        width: 100%;
+        background-color: #fbe3c3;
+        border-radius: 30px;
+        padding: 14px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        margin-bottom: 25px;
+      }
+
+      .title-text {
+        color: #3a1b0c;
+        font-weight: 700;
+        font-size: 24px;
+        letter-spacing: 1px;
+      }
+
+      .home-link {
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        text-decoration: none;
+      }
+
+      .home-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 3px solid #3a1b0c;
+        display: block;
+      }
+
+      .work-link {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        text-decoration: none;
+      }
+
+      .work-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 3px solid #3a1b0c;
+        display: block;
+        object-fit: contain;
+      }
+
+      .goal-section {
+        background-color: #fbe3c3;
+        border-radius: 30px;
+        padding: 18px 22px 22px;
+        margin-bottom: 30px;
+        border: 3px solid #3a1b0c;
+      }
+
+      .goal-label {
+        display: inline-block;
+        background-color: #3a1b0c;
+        color: #fbe3c3;
+        padding: 4px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+
+      .goal-text-box {
+        background-color: #3a1b0c;
+        color: #fbe3c3;
+        border-radius: 20px;
+        padding: 16px 18px;
+        font-size: 12px;
+        line-height: 1.5;
+      }
+
+      .goal-text-box p + p {
+        margin-top: 8px;
+      }
+
+      .outfit-card {
+        background-color: #fbe3c3;
+        border-radius: 30px;
+        padding: 20px 18px 24px;
+        margin-bottom: 25px;
+        border: 3px solid #3a1b0c;
+      }
+
+      .outfit-title {
+        display: inline-block;
+        background-color: #3a1b0c;
+        color: #fbe3c3;
+        padding: 6px 20px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        margin: 0 auto 15px;
+        text-align: center;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      /* layout for each image + caption */
+      .outfit-images {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .image-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 260px; /* controls available width for each image+caption */
+      }
+
+      .image-box img {
+        max-height: 320px; /* larger so images appear taller */
+        width: auto;
+        border-radius: 6px;
+        object-fit: contain;
+        display: block;
+      }
+
+      .caption {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #3a1b0c;
+        text-align: center;
+        font-weight: 600;
+      }
+
+      .arrow {
+        font-size: 28px;
+        font-weight: 700;
+        color: #3a1b0c;
+        padding: 0 14px;
+      }
+
+      .contact {
+        text-align: center;
+        margin-top: 18px;
+        font-size: 11px;
+      }
+
+      .contact a {
+        text-decoration: none;
+        color: #fbe3c3;
+        border-top: 1px solid #3a1b0c;
+        padding-top: 6px;
+        display: inline-block;
+        letter-spacing: 0.5px;
+      }
+
+      @media (max-width: 1000px) {
+        .image-box {
+          width: 200px;
+        }
+
+        .image-box img {
+          max-height: 260px;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .outfit-images {
+          flex-direction: column;
+        }
+        .image-box {
+          width: 100%;
+          max-width: 420px;
+        }
+        .image-box img {
+          max-height: 300px;
+        }
+        .arrow {
+          transform: rotate(90deg);
+          margin: 12px 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <div class="title-bar">
+        <!-- WORK BUTTON (left) -->
+        <a
+          class="work-link"
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/work.html"
+        >
+          <img
+            class="work-icon"
+            src="C:\Users\Yuutika Hudaale\Downloads\work.png"
+            alt="Work"
+          />
+        </a>
+
+        <span class="title-text">RESTYLING OUTFITS IN 2025</span>
+
+        <a
+          class="home-link"
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/homepage.html"
+        >
+          <img
+            class="home-icon"
+            src="C:\Users\Yuutika Hudaale\Downloads\3574480-200.png"
+            alt="Home"
+          />
+        </a>
+      </div>
+
+      <section class="goal-section">
+        <div class="goal-label">GOAL</div>
+        <div class="goal-text-box">
+          <p>
+            The project <b>“Reimagining costumes in 2025”</b> features a
+            creative exploration of blending nostalgia with modern fashion by
+            reinterpreting Sridevi’s iconic looks from the 1987 Bollywood film
+            <i>Mr. India</i>.
+          </p>
+          <p>
+            The outfits were styled to reflect the character’s versatility—
+            playful, powerful and romantic—while giving them a fresh,
+            contemporary twist.
+          </p>
+          <p>
+            The process below shows the original look, the renewed idea and the
+            new look on a model.
+          </p>
+        </div>
+      </section>
+
+      <!-- Outfit 1 -->
+      <section class="outfit-card">
+        <div class="outfit-title">Outfit 1</div>
+
+        <div class="outfit-images">
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\385d5e9a91660738a166a4d7f9091c76.png"
+              alt="Original Hawa Hawai outfit"
+            />
+            <div class="caption">Original outfit</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\1.png"
+              alt="Renewed Hawa Hawai outfit sketch"
+            />
+            <div class="caption">Idea illustrated on paper</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\gold.png"
+              alt="Modern Hawa Hawai outfit on model"
+            />
+            <div class="caption">Outfit on a model</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outfit 2 -->
+      <section class="outfit-card">
+        <div class="outfit-title">Outfit 2</div>
+
+        <div class="outfit-images">
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\untitled_design_-_2023-08-11t135256.598.png"
+              alt="Original raindance outfit"
+            />
+            <div class="caption">Original outfit</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\2.png"
+              alt="Renewed raindance outfit sketch"
+            />
+            <div class="caption">Idea illustrated on paper</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\ChatGPT Image Nov 28, 2025, 05_12_46 PM.png"
+              alt="Modern raindance outfit on model"
+            />
+            <div class="caption">Outfit on a model</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outfit 3 -->
+      <section class="outfit-card">
+        <div class="outfit-title">Outfit 3</div>
+
+        <div class="outfit-images">
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\Screenshot 2025-11-28 175020.png"
+              alt="Original outfit 3"
+            />
+            <div class="caption">Original outfit</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\4.png"
+              alt="Idea sketch outfit 3"
+            />
+            <div class="caption">Idea illustrated on paper</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\ChatGPT Image Nov 28, 2025, 05_41_24 PM.png"
+              alt="Model outfit 3"
+            />
+            <div class="caption">Outfit on a model</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outfit 4 -->
+      <section class="outfit-card">
+        <div class="outfit-title">Outfit 4</div>
+
+        <div class="outfit-images">
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\Screenshot 2025-11-28 175033.png"
+              alt="Original outfit 4"
+            />
+            <div class="caption">Original outfit</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\5.png"
+              alt="Idea sketch outfit 4"
+            />
+            <div class="caption">Idea illustrated on paper</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\ChatGPT Image Nov 28, 2025, 05_12_58 PM.png"
+              alt="Model outfit 4"
+            />
+            <div class="caption">Outfit on a model</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outfit 5 -->
+      <section class="outfit-card">
+        <div class="outfit-title">Outfit 5</div>
+
+        <div class="outfit-images">
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\Screenshot 2025-11-28 175050.png"
+              alt="Original outfit 5"
+            />
+            <div class="caption">Original outfit</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\6.png"
+              alt="Idea sketch outfit 5"
+            />
+            <div class="caption">Idea illustrated on paper</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\ChatGPT Image Nov 28, 2025, 05_41_10 PM.png"
+              alt="Model outfit 5"
+            />
+            <div class="caption">Outfit on a model</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outfit 6 -->
+      <section class="outfit-card">
+        <div class="outfit-title">Outfit 6</div>
+
+        <div class="outfit-images">
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\Screenshot 2025-11-28 175147.png"
+              alt="Original outfit 6"
+            />
+            <div class="caption">Original outfit</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\3.png"
+              alt="Idea sketch outfit 6"
+            />
+            <div class="caption">Idea illustrated on paper</div>
+          </div>
+
+          <span class="arrow">→</span>
+
+          <div class="image-box">
+            <img
+              src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\redesigning sridevi outfits\Gemini_Generated_Image_lt108qlt108qlt10.png"
+              alt="Model outfit 6"
+            />
+            <div class="caption">Outfit on a model</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="contact">
+        <a
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/about_me.html"
+        >
+          CONTACT ME
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

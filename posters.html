@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Posters</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        font-family: Imprima;
+        background: #f6e2c9;
+        display: flex;
+        justify-content: center;
+        padding: 20px 6px;
+        color: #1b0a04;
+        background-color: #2b1500;
+      }
+
+      .page {
+        width: 100%;
+        max-width: 1180px;
+      }
+
+      .title-bar {
+        position: relative;
+        background: #f0d5b3;
+        border-radius: 999px;
+        border: 4px solid #2a1308;
+        padding: 18px 32px;
+        text-align: center;
+        margin-bottom: 26px;
+      }
+
+      .title-bar h1 {
+        font-size: 26px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: #2a1308;
+      }
+
+      .home-btn {
+        position: absolute;
+        right: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 3px solid #2a1308;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .home-btn img {
+        width: 80%;
+        height: 80%;
+        object-fit: contain;
+        display: block;
+      }
+
+      .work-btn {
+        position: absolute;
+        left: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 3px solid #2a1308;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .work-btn img {
+        width: 80%;
+        height: 80%;
+        object-fit: contain;
+        display: block;
+      }
+
+      .panel {
+        background: #f0d5b3;
+        border-radius: 30px;
+        border: 4px solid #2a1308;
+        padding: 24px 26px 22px;
+        margin-bottom: 24px;
+      }
+
+      .panel-heading {
+        text-align: center;
+        font-weight: 700;
+        font-size: 20px;
+        margin-bottom: 18px;
+        color: #2a1308;
+      }
+
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+
+        justify-items: center;
+        text-align: center;
+      }
+
+      .info-card {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .info-pill {
+        display: inline-block;
+        background: #2a1308;
+        color: #e0b16c;
+        padding: 5px 18px;
+        border-radius: 999px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        font-size: 18px;
+        margin: 0 auto 8px;
+      }
+
+      .info-body {
+        background: #2a1308;
+        color: #ffffff;
+        border-radius: 18px;
+        padding: 12px 14px;
+        font-size: 14px;
+        line-height: 1.5;
+
+        width: 92%;
+        text-align: left;
+      }
+
+      .info-body ul {
+        list-style: disc;
+        margin-left: 16px;
+      }
+
+      .posters-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        justify-items: center;
+        align-items: start;
+      }
+
+      .poster-card {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+      }
+
+      .poster-label {
+        display: inline-block;
+        background: #2a1308;
+        color: #e0b16c;
+        padding: 4px 18px;
+        border-radius: 999px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        font-size: 18px;
+        margin: 0 auto 6px;
+      }
+
+      .poster-frame {
+        background: #2a1308;
+        border-radius: 22px;
+        padding: 12px 12px 10px;
+        width: 92%;
+        max-width: 360px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .poster-image {
+        width: 100%;
+        height: auto;
+        border-radius: 14px;
+        border: 2px solid #000;
+        display: block;
+        object-fit: contain;
+        background: transparent;
+      }
+
+      .poster-caption {
+        color: #ffffff;
+        font-size: 14px;
+        line-height: 1.4;
+        text-align: center;
+        width: 100%;
+        margin-top: 6px;
+      }
+
+      .footer {
+        text-align: center;
+        margin-top: 10px;
+        font-weight: 600;
+      }
+
+      .contact-link {
+        color: #f6e2c9;
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      .contact-link:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 800px) {
+        .info-grid,
+        .posters-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .title-bar {
+          padding-right: 64px;
+        }
+
+        .title-bar h1 {
+          font-size: 22px;
+        }
+
+        .poster-label {
+          margin-left: 4%;
+        }
+
+        .info-body {
+          width: 100%;
+        }
+
+        .poster-frame {
+          max-width: 540px;
+          width: 96%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="title-bar">
+        <a
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/work.html"
+          class="work-btn"
+        >
+          <img src="C:/Users/Yuutika Hudaale/Downloads/work.png" alt="work" />
+        </a>
+
+        <h1>POSTERS FOR A MOVIE</h1>
+
+        <a
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/homepage.html"
+          class="home-btn"
+        >
+          <img
+            src="C:/Users/Yuutika Hudaale/Downloads/3574480-200.png"
+            alt="home"
+          />
+        </a>
+      </header>
+
+      <section class="panel">
+        <h2 class="panel-heading">WHAT IS THIS PROJECT ABOUT?</h2>
+        <br />
+
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-pill">Plot</div>
+            <div class="info-body">
+              Plot: In a forgotten European town trapped in time, an eccentric
+              clockmaker builds a mysterious clock that counts backward. As each
+              tick echoes through the cobblestone streets, the townspeople begin
+              to experience fragments of their pasts. The clock is prophesied to
+              reset time itself at midnight, giving everyone a second chance —
+              or erasing them forever.
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-pill">Audience</div>
+            <div class="info-body">
+              <ul>
+                <li>
+                  <strong>Primary Audience:</strong> 16–30 year olds
+                  (theater-goers, students, young adults).
+                </li>
+                <li>
+                  <strong>Secondary Audience:</strong> General theater lovers
+                  with an interest in mystery, magical and psychological drama.
+                </li>
+                <li>
+                  <strong>Tone of Engagement:</strong> Curious, emotionally
+                  invested, intrigued by visual metaphors.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-pill">My idea</div>
+            <div class="info-body">
+              This project involved creating a set of three concept posters for
+              <em>The Clockmaker’s Prophecy</em>, visually interpreting the
+              play’s themes of time, fate, and tension. Each poster uses
+              symbolic imagery and a cohesive, minimal composition. The series
+              explores how stylistic storytelling can communicate the narrative
+              essence of a theatrical production.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="posters-grid">
+          <!-- POSTER 1 -->
+          <article class="poster-card">
+            <div class="poster-label">Poster 1</div>
+            <div class="poster-frame">
+              <a
+                href="C:\Users\Yuutika Hudaale\Desktop\portfolio content\imaging posters\poster 1.png"
+              >
+                <img
+                  class="poster-image"
+                  src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\imaging posters\poster 1.png"
+                  alt="Poster 1"
+                />
+              </a>
+              <p class="poster-caption">
+                A symbolic visual of time suspended in human hands, reflecting
+                the tension between destiny and choice.
+              </p>
+            </div>
+          </article>
+
+          <!-- POSTER 2 -->
+          <article class="poster-card">
+            <div class="poster-label">Poster 2</div>
+            <div class="poster-frame">
+              <a
+                href="C:\Users\Yuutika Hudaale\Desktop\portfolio content\imaging posters\poster 2.png"
+              >
+                <img
+                  class="poster-image"
+                  src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\imaging posters\poster 2.png"
+                  alt="Poster 2"
+                />
+              </a>
+              <p class="poster-caption">
+                A mysterious, looming world where time governs fate and every
+                second brings you closer to the unknown.
+              </p>
+            </div>
+          </article>
+
+          <!-- POSTER 3 -->
+          <article class="poster-card">
+            <div class="poster-label">Poster 3</div>
+            <div class="poster-frame">
+              <a
+                href="C:\Users\Yuutika Hudaale\Desktop\portfolio content\imaging posters\poster 3.png"
+              >
+                <img
+                  class="poster-image"
+                  src="C:\Users\Yuutika Hudaale\Desktop\portfolio content\imaging posters\poster 3.png"
+                  alt="Poster 3"
+                />
+              </a>
+              <p class="poster-caption">
+                A character-driven portrayal of the clockmaker, surrounded by
+                machinery of time and consequence.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <a
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/about_me.html"
+          class="contact-link"
+          >CONTACT ME</a
+        >
+      </footer>
+    </div>
+  </body>
+</html>

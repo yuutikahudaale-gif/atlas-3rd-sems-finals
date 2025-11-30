@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Homepage</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        background: #2b1808;
+        font-family: "Imprima";
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .top-bar {
+        height: 80px;
+        background: #2b1808;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 40px;
+      }
+
+      .search-pill {
+        background: #f3f2d8;
+        padding: 10px 18px;
+        border-radius: 40px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 13px;
+      }
+      .search-pill img {
+        width: 16px;
+        height: 16px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 20px;
+      }
+      .nav-links a {
+        color: #f3f2d8;
+        font-size: 14px;
+        text-decoration: underline;
+      }
+
+      .hero-wrapper {
+        padding: 20px 40px;
+        background: #2b1808;
+      }
+
+      .hero {
+        width: 100%;
+        height: 720px;
+        border-radius: 40px;
+        overflow: hidden;
+        position: relative;
+        background: black;
+      }
+
+      .hero .bg {
+        position: absolute;
+        inset: 0;
+        opacity: 0.35;
+      }
+      .hero .bg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 40px;
+      }
+
+      .overlay {
+        position: absolute;
+        inset: 0;
+        color: #f3f2d8;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 60px;
+        z-index: 3;
+      }
+
+      .top-left-text h1 {
+        font-size: 120px;
+        line-height: 0.9;
+      }
+
+      .bottom-right-text {
+        align-self: flex-end;
+        text-align: right;
+      }
+      .bottom-right-text h1 {
+        font-size: 120px;
+        line-height: 0.9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="top-bar">
+      <div class="search-pill">
+        <img src="C:/Users/Yuutika Hudaale/Downloads/search-icon-png-5.png" />
+        WHAT ARE YOU LOOKING FOR?
+      </div>
+
+      <div class="nav-links">
+        <a
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/about_me.html"
+        >
+          ABOUT ME
+        </a>
+
+        <a
+          href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/work.html"
+        >
+          MY WORK
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-wrapper">
+      <div class="hero">
+        <div class="bg">
+          <img
+            src="C:/Users/Yuutika Hudaale/Desktop/portfolio content/photography/IMG_6582.JPG"
+          />
+        </div>
+
+        <div class="overlay">
+          <div class="top-left-text">
+            <h1>CREATIVE</h1>
+            <h1>PORTFOLIO</h1>
+          </div>
+
+          <div class="bottom-right-text">
+            <h1>YUUTIKA</h1>
+            <h1>HUDAALE</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
